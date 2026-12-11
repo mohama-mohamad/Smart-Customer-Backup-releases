@@ -34,6 +34,10 @@ until it is verified.
 |:---:|:---:|
 | ![PC information](images/pc-information.png) | ![Browse drives](images/browse.png) |
 
+| Device info |
+|:---:|
+| ![Device info](images/device-info.png) |
+
 | Destination | Copying and verifying |
 |:---:|:---:|
 | ![Destination](images/destination.png) | ![Progress](images/progress.png) |
@@ -54,6 +58,8 @@ until it is verified.
   even the Public folder and accounting/database files found by type.
 - **Browse any drive** — tick single folders or files from C:, D: or any other drive, with files shown
   or hidden.
+- **Device info** — the Windows key stored in the firmware, manufacturer, model, serial number and BIOS
+  version, with copy buttons and a link to the maker's support page.
 - **SHA-256 verification** — every file is read back from the destination disk and compared to the
   source; a report is saved with the backup.
 - **Resilient copying** — a failed file is retried, a file held open by another program is read
