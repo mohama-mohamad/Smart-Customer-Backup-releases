@@ -30,6 +30,10 @@ until it is verified.
 |:---:|:---:|
 | ![Customer](images/customer.png) | ![Choose files](images/choose-files.png) |
 
+| PC information | Browse drives |
+|:---:|:---:|
+| ![PC information](images/pc-information.png) | ![Browse drives](images/browse.png) |
+
 | Destination | Copying and verifying |
 |:---:|:---:|
 | ![Destination](images/destination.png) | ![Progress](images/progress.png) |
@@ -48,6 +52,8 @@ until it is verified.
 - **Finds what is easy to forget** — Desktop, Documents, Downloads, Pictures, Videos, Music,
   Favorites, browser bookmarks, mail archives, a folder the customer created in an unusual place,
   even the Public folder and accounting/database files found by type.
+- **Browse any drive** — tick single folders or files from C:, D: or any other drive, with files shown
+  or hidden.
 - **SHA-256 verification** — every file is read back from the destination disk and compared to the
   source; a report is saved with the backup.
 - **Resilient copying** — a failed file is retried, a file held open by another program is read
@@ -58,8 +64,8 @@ until it is verified.
 - **Safe restore** — puts files back into the signed-in user's folders and never overwrites an
   existing file; a damaged or incomplete backup can be verified with **Check backup** before it is
   relied on, and a folder holding several backups lets you pick which one to restore.
-- **Also saves** — the installed-program list, the Windows/Office product keys, and optionally
-  Wi-Fi networks and device drivers.
+- **PC information** — the installed-program list, Windows/Office product keys, BitLocker keys, and
+  optionally Wi-Fi passwords and device drivers, saved with the files or on their own.
 - **Printable handover receipt** — with your shop's name and logo, for the customer to sign.
 - **Signed automatic updates** — the app checks for new releases in the background and installs
   them silently; only a release signed with the developer's private key is ever accepted.
